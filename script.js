@@ -12,7 +12,7 @@ form.addEventListener('submit', function(event){
     const numero = document.getElementById('contatoAluno').value;
 
     const novoItem = document.createElement('li');
-    novoItem.innerHTML = `<strong> ${nome} </strong> - ${idade} anos - <strong> ${cpf} </strong> - ${turma} - ${numero}`;
+    novoItem.innerHTML = `<strong> ${nome} </strong> - ${idade} anos - CPF: ${cpf} - Turma: ${turma} - Contato do Aluno: ${numero}`;
 
     lista.appendChild(novoItem);
 
